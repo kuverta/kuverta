@@ -152,7 +152,7 @@ jobs:
 
       # No `cache:` here on purpose, for the reason above: nothing restored
       # into a signing job that the job cannot verify.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v4.4.0 # zizmor: ignore[cache-poisoning]
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v4.4.0 # zizmor: ignore[cache-poisoning]
         with:
           node-version: 22
 
